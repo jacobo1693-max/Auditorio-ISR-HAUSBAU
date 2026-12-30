@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/app.mjs": {"includeFiles": "private/**"}
+  },
+  "rewrites": [
+    {"source": "/", "destination": "/api/app?file=index.html"},
+    {"source": "/index.html", "destination": "/api/app?file=index.html"},
+    {"source": "/tax.js", "destination": "/api/app?file=tax.js"},
+    {"source": "/app.js", "destination": "/api/app?file=app.js"},
+    {"source": "/microsip.js", "destination": "/api/app?file=microsip.js"},
+    {"source": "/sim-engine.js", "destination": "/api/app?file=sim-engine.js"},
+    {"source": "/catalog.js", "destination": "/api/app?file=catalog.js"},
+    {"source": "/weekly.js", "destination": "/api/app?file=weekly.js"}
+  ]
+}
